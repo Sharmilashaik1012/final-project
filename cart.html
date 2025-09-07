@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Cart · Capstone Shop</title>
+<link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+    <strong>🛍️ Capstone Shop</strong>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart (<span class="cart-count">0</span>)</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <h1>Your Cart</h1>
+  <table id="cartTable" class="table">
+    <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Line</th></tr></thead>
+    <tbody id="cartBody"></tbody>
+  </table>
+  <p class="total">Total: <span id="total">$0.00</span></p>
+  <button class="btn secondary" onclick="localStorage.removeItem('cart'); location.reload()">Clear Cart</button>
+</main>
+<footer><div class="container">© 2025 Capstone Shop</div></footer>
+<script defer src="app.min.js"></script>
+</body>
+</html>

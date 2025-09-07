@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capstone Shop</title>
+<link rel="preload" href="style.min.css" as="style">
+<link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+    <strong>🛍️ Capstone Shop</strong>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart (<span class="cart-count">0</span>)</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <div>
+      <h1>Fast, responsive & cross‑browser.</h1>
+      <p>This demo shop is your capstone: filters, cart with localStorage, API calls, lazy images, and optimized assets.</p>
+      <a class="btn" href="products.html">Browse Products</a>
+    </div>
+    <img src="images/p1.svg" alt="hero" loading="lazy">
+  </section>
+
+  <section style="margin-top:24px">
+    <h2>Featured</h2>
+    <div id="featured" class="grid"></div>
+  </section>
+
+  <section style="margin-top:24px">
+    <h2>Just for fun</h2>
+    <p id="joke">(loading a tiny joke via API…)</p>
+  </section>
+</main>
+<footer><div class="container">© 2025 Capstone Shop</div></footer>
+<script defer src="app.min.js"></script>
+</body>
+</html>

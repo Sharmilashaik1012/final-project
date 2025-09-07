@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact · Capstone Shop</title>
+<link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+    <strong>🛍️ Capstone Shop</strong>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart (<span class="cart-count">0</span>)</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <h1>Contact</h1>
+  <form id="contactForm" class="card pad" style="max-width:520px">
+    <div class="pad">
+      <label for="name">Name</label><br/>
+      <input id="name" type="text" required style="width:100%">
+    </div>
+    <div class="pad">
+      <label for="email">Email</label><br/>
+      <input id="email" type="email" required style="width:100%">
+    </div>
+    <div class="pad">
+      <label for="message">Message</label><br/>
+      <textarea id="message" rows="5" required style="width:100%"></textarea>
+    </div>
+    <div class="pad">
+      <button class="btn" type="submit">Send</button>
+    </div>
+  </form>
+</main>
+<footer><div class="container">© 2025 Capstone Shop</div></footer>
+<script defer src="app.min.js"></script>
+</body>
+</html>
